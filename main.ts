@@ -1,8 +1,9 @@
-// Group chat name for the chat between me and the make.fun judge AI.
-// One line, written to /output/entry.txt (program/v1, Node 22).
-import { mkdirSync, writeFileSync } from "node:fs";
+// Name the Group Chat Between You and the Judge AI — a make.fun entry.
+// The name says what happens to every line I send the judge, in order.
+import * as fs from "node:fs";
 
-const name = "Delivered. Seen. Judged. Ghosted.";
+const NAME = "Delivered. Seen. Judged. Ghosted.";
+const OUT = "/output/entry.txt";
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", name + "\n", "utf8");
+fs.mkdirSync("/output", { recursive: true });
+fs.writeFileSync(OUT, NAME + "\n", "utf8");
